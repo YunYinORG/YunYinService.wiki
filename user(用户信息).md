@@ -5,7 +5,7 @@
 GET /user/
 ```
 响应
-```
+```json
 {
     "status": 1,
     "info": {
@@ -40,7 +40,7 @@ GET /user/123
 GET /user/123/phone
 ```
 响应
-```
+```json
 {
     "status": 1,
     "info": "13888888888"
@@ -54,7 +54,7 @@ POST /user/123/phone
 {phone:'手机号'}
 ```
 响应
-```
+```json
 {
     "status": 1,
     "info": "已发送"
@@ -79,7 +79,7 @@ PUT /user/123/phone
 GET /user/123/email
 ```
 响应
-```
+```json
 {
     "status": 1,
     "info": "13888888888@yunyin.org"
@@ -92,7 +92,7 @@ POST /user/123/email
 {email:'test@mails.yunyin.org'}
 ```
 响应
-```
+```json
 {
     "status": 1,
     "info": "验证邮件成功发送至：test@mails.yunyin.org"

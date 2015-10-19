@@ -1,5 +1,3 @@
-#用户信息接口
-
 ## 获取登录信息 GET /user/
 ```
 GET /user/
@@ -67,7 +65,7 @@ PUT /user/123/phone
 {code:'验证码'}
 ```
 响应
-```
+```json
 {
     "status": 1,
     "info": "绑定成功"

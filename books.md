@@ -4,7 +4,8 @@ GET /books/?page=1&key=关键字
 ```
 
 返回结果
-```json{
+```json
+{
 "status": 1,
 "info":
  [

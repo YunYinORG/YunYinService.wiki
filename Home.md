@@ -29,8 +29,11 @@ YunYin API接口
 ```
 其他情况操作失败
 
-## 用户端API接口
+## 用户端API接口列表
 
 * [验证auth](https://github.com/YunYinORG/YunYinService/wiki/auth)
-* [资源books](https://github.com/YunYinORG/YunYinService/wiki/books)
-* [用户user](https://github.com/YunYinORG/YunYinService/wiki/user)
+* [资源books](https://github.com/YunYinORG/YunYinService/wiki/books)【部分需登录】
+* [文件file](https://github.com/YunYinORG/YunYinService/wiki/file)【必须已登录】
+* [密码password](https://github.com/YunYinORG/YunYinService/wiki/password)【部分登录】
+* [用户user](https://github.com/YunYinORG/YunYinService/wiki/user)【必须已登录】
+

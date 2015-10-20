@@ -76,6 +76,7 @@ POST /password/verify
 "number":"学号",
 "password":"密码",
 "sch_id":"学校id”
+"code":"验证码"(可选)
 }
 ```
 操作成功响应

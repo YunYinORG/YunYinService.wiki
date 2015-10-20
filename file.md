@@ -117,3 +117,14 @@ POST /file/123/print
 'requirements':'备注信息，未设置不提交此参数'
 }
 ```
+添加成功的响应
+```json
+{
+"status": 1,
+"info":{
+	"msg": "打印任务添加成功",
+	"id": "26",
+	"name": "测试文件.docx"
+}
+}
+```

@@ -34,6 +34,7 @@ YunYin API接口
 * [学校school](https://github.com/YunYinORG/YunYinService/wiki/school)【无需登录】
 * [分享share](https://github.com/YunYinORG/YunYinService/wiki/share)【部分登录】
 * [标签tags](https://github.com/YunYinORG/YunYinService/wiki/tags)【部分登录】
+* [订单task](https://github.com/YunYinORG/YunYinService/wiki/tags)【必须已登录】
 * [用户user](https://github.com/YunYinORG/YunYinService/wiki/user)【必须已登录】
 
 ## 打印店端API接口列表

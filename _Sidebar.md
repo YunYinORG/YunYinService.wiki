@@ -1,0 +1,11 @@
+# 学生端接口
+* [验证auth](https://github.com/YunYinORG/YunYinService/wiki/auth)
+* [资源books](https://github.com/YunYinORG/YunYinService/wiki/books)【部分需登录】
+* [文件file](https://github.com/YunYinORG/YunYinService/wiki/file)【必须已登录】
+* [密码password](https://github.com/YunYinORG/YunYinService/wiki/password)【部分登录】
+* [打印店printers](https://github.com/YunYinORG/YunYinService/wiki/printers)【部分登录】
+* [学校school](https://github.com/YunYinORG/YunYinService/wiki/school)【无需登录】
+* [分享share](https://github.com/YunYinORG/YunYinService/wiki/share)【部分登录】+
+* [标签tags](https://github.com/YunYinORG/YunYinService/wiki/tags)【部分登录】
+* [订单task](https://github.com/YunYinORG/YunYinService/wiki/task)【必须登录】+
+* [用户user](https://github.com/YunYinORG/YunYinService/wiki/user)【必须已登录】

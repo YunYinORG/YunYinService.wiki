@@ -25,7 +25,7 @@ POST /tags/
 {'name':'标签名'}
 ```
 响应
-```
+```json
 {
 "status": 1,
 "info":
@@ -60,7 +60,7 @@ POST /tags/123
 {'sid':'关联的shareid'}
 ```
 响应
-```
+```json
 {
 "status": 1,
 "info":"msg": "添加成功"

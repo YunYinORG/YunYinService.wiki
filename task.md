@@ -29,7 +29,7 @@ GET /task/?page=1
 ```
 
 ## 修改打印任务 PUT task/:id
-```json
+```
 PUT /task/1234
 {pri_id="打印店id",copies="份数",color="彩印",isdouble="双面",'format'="格式要求",requrements="要求"}
 ```

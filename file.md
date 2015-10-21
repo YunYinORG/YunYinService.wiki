@@ -47,7 +47,7 @@ POST /file/
 
 ## 获取文件列表 GET /file/
 ```
-GET /file/
+GET /file/?page=1key=关键词可无
 ```
 操作成功响应
 ```json

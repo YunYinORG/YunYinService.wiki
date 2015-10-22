@@ -5,12 +5,58 @@
 POST /auth/
 {number:'学号',password:'密码',sch_id:'学校ID，可选'}
 ```
+参数说明
++ `number` 学号 ，必须
++ `password` 密码，必须
++ `sch_id` 限制学校，可选
++ `code` 验证码，可选
++ `verify_cookie` 验证cookie和code同步
 
-学号`number`，密码`password`为必须
-学校`sch_id`，学校可选（可以无此参数）支持数字，数组（多个学校）
+响应
 
+注册(验证成功)
+```json
+{
+"status": 2,
+"info":{
+  "sid":"字符串session id",
+  "user":{
+   "number":"学号",
+   "name":"姓名",
+   "sch_id":"学校id"
+   },
+  "msg":"验证成功",
+  "url":"/User/"
+ }
+}
+``` 
+登陆成功
+```json
+{
+"status": 1,
+"info":{
+  "sid":"session id",
+  "user":{
+   "number":"学号",
+   "name":"姓名",
+   "sch_id":"学校id"
+   },
+  "msg":"登录成功",
+  "token":"用于保存token"
+}
+}
+``` 
+
+`sid`需要保存下来，作为header中的`Last-Event-ID`的参数
 
 ## 注销 GET /auth/logout
 ```
 GET /auth/logout
+```
+响应
+```json
+{
+"status": 1,
+"info":"注销成功!"
+}
 ```

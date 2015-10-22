@@ -3,13 +3,14 @@
 ## 登陆验证 POST /auth/
 ```
 POST /auth/
-{number:'学号',password:'密码',sch_id:'学校ID，可选'}
+{number:'学号',password:'密码'}
 ```
 参数说明
 + `number` 学号 ，必须
 + `password` 密码，必须
 + `sch_id` 限制学校，可选
 + `code` 验证码，可选
++ `verify_cookie` 验证码同步cookie，可选(app端使用)
 
 响应
 

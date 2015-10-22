@@ -18,6 +18,7 @@ POST /auth/
 {
 "status": 2,
 "info":{
+  "sid":"字符串session id",
   "user":{
    "number":"学号",
    "name":"姓名",
@@ -33,17 +34,18 @@ POST /auth/
 {
 "status": 1,
 "info":{
+  "sid":"session id",
   "user":{
    "number":"学号",
    "name":"姓名",
    "sch_id":"学校id"
    },
   "msg":"登录成功",
+  "token":"用于保存token"
 }
 }
 ``` 
-
-`sid`需要保存下来，作为header中的`Last-Event-ID`的参数
+说明其中`token`和`sid`(header中的`Session-ID`的参数)为APP中使用的参数
 
 ## 注销 GET /auth/logout
 ```

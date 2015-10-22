@@ -21,7 +21,7 @@ GET /school/?key=关键词
 GET /school/1
 ```
 应答结果
-```
+```json
 {
 "status": 1,
 "info":{
@@ -41,7 +41,7 @@ GET /school/1
 GET /school/2/code
 ```
 应答
-```
+```json
 {
 "status": 1,
 "info":{
@@ -63,8 +63,6 @@ POST /shcool/number
 ```json
 {
 "status": 1,
-"info":{
-"2": 0
-}
+"info":{"2": 0}
 }
 ```

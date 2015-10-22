@@ -13,8 +13,23 @@ GET /user/
     }
 }
 ```
-
-## 用户信息 GET /user/:id
+## 注册用户 POST /user/
+```
+POST /user/
+{password:'密码md5之后的32位小写字符,如果空使用认证密码'}
+```
+响应
+```json
+{
+    "status": 1,
+    "info": {
+        "msg": "亲爱的同学,已经成功登录",
+        "token": "token字符串,开免登录使用",
+        "user": {"id":12,"number":"学号","name":"姓名","sch_id":"学校id"}
+    }
+}
+```
+## 用户相信信息 GET /user/:id
 ````
 GET /user/123
 ````
@@ -43,7 +58,6 @@ GET /user/123/phone
     "status": 1,
     "info": "13888888888"
 }
-
 ```
 
 ## 绑定手机(发送手机验证码) POST /user/:id/phone

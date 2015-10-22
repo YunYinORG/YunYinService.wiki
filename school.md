@@ -44,7 +44,10 @@ GET /school/2/code
 ```
 {
 "status": 1,
-"info": "data:image/png;base64,base64编码的图像"
+"info":{
+   "img":"data:image/png;base64,base64编码的图像",
+   "verify_cookie":"验证cookie字符串"
+  }
 }
 ```
 

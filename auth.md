@@ -10,7 +10,6 @@ POST /auth/
 + `password` 密码，必须
 + `sch_id` 限制学校，可选
 + `code` 验证码，可选
-+ `verify_cookie` 验证cookie和code同步
 
 响应
 
@@ -19,7 +18,6 @@ POST /auth/
 {
 "status": 2,
 "info":{
-  "sid":"字符串session id",
   "user":{
    "number":"学号",
    "name":"姓名",
@@ -35,14 +33,12 @@ POST /auth/
 {
 "status": 1,
 "info":{
-  "sid":"session id",
   "user":{
    "number":"学号",
    "name":"姓名",
    "sch_id":"学校id"
    },
   "msg":"登录成功",
-  "token":"用于保存token"
 }
 }
 ``` 

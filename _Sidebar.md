@@ -11,4 +11,4 @@
 * [用户user](index_user)【必须已登录】
 
 # 打印店端接口
-* [登陆auth](printer_auth)
+* [登录auth](printer_auth)

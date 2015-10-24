@@ -1,13 +1,14 @@
 # 学生端接口
-* [验证auth](https://github.com/YunYinORG/YunYinService/wiki/index_auth)
-* [资源books](https://github.com/YunYinORG/YunYinService/wiki/index_books)【部分需登录】
-* [文件file](https://github.com/YunYinORG/YunYinService/wiki/index_file)【必须已登录】
-* [密码password](https://github.com/YunYinORG/YunYinService/wiki/index_password)【部分登录】
-* [打印店printers](https://github.com/YunYinORG/YunYinService/wiki/index_printers)【部分登录】
-* [学校school](https://github.com/YunYinORG/YunYinService/wiki/index_school)【无需登录】
-* [分享share](https://github.com/YunYinORG/YunYinService/wiki/index_share)【部分登录】+
-* [标签tags](https://github.com/YunYinORG/YunYinService/wiki/index_tags)【部分登录】
-* [订单task](https://github.com/YunYinORG/YunYinService/wiki/index_task)【必须登录】+
-* [用户user](https://github.com/YunYinORG/YunYinService/wiki/index_user)【必须已登录】
+* [验证auth](index_auth)
+* [资源books](index_books)【部分需登录】
+* [文件file](index_file)【必须已登录】
+* [密码password](index_password)【部分登录】
+* [打印店printers](index_printers)【部分登录】
+* [学校school](index_school)【无需登录】
+* [分享share](index_share)【部分登录】+
+* [标签tags](index_tags)【部分登录】
+* [订单task](index_task)【必须登录】+
+* [用户user](index_user)【必须已登录】
+
 # 打印店端接口
 * [登陆auth](printer_auth)

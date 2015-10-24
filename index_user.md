@@ -1,3 +1,6 @@
+##user
+用户信息接口 /user/
+
 ## 获取登录信息 GET /user/
 ```
 GET /user/

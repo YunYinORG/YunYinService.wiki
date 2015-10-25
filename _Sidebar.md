@@ -12,3 +12,8 @@
 
 # 打印店端接口
 * [登录auth](printer_auth)
+* [资源books](printer_books)
+* [信息info](printer_info)
+* [密码password](printer_password)
+* [订单task](printer_task)
+* [用户user](printer_user)

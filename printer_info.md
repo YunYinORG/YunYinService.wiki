@@ -1,11 +1,11 @@
-/printer/printer
+/printer/info
 =============
 打印店信息管理接口
 
-* 获取打印店信息 GET /printer/printer/:id
+* 获取打印店信息 GET /printer/info/:id
 -------------
 ```
-GET /printer/printer/12
+GET /printer/info/12
 ```
 返回数据
 ```json
@@ -31,10 +31,10 @@ GET /printer/printer/12
 }
 ```
 
-* 修改打印店信息 PUT /printer/printer/:id
+* 修改打印店信息 PUT /printer/info/:id
 ------------
 ```
-PUT /printer/printer/12
+PUT /printer/info/12
 ```
 参数说明
 + `name` 店名

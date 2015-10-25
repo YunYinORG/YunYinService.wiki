@@ -61,3 +61,32 @@ GET /printer/books/123
 }
 }
 ```
+
+## 修改信息 PUT /printer/books/:id
+```
+PUT /printer/books/123
+{name,price,detail}
+```
+参数未修改则无需提交
+
+返回
+```json
+{
+"status": 1,
+"info":{
+"修改的信息"
+}
+}
+```
+
+## 删除 DELETE /printer/books/:id
+```
+DELETE /printer/books/123
+```
+返回
+```json
+{
+"status": 1,
+"info":"删除成功！"
+}
+```

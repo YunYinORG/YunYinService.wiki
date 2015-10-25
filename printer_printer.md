@@ -2,7 +2,7 @@
 =============
 打印店信息管理接口
 
-获取打印店信息 GET /printer/printer/:id
+* 获取打印店信息 GET /printer/printer/:id
 -------------
 ```
 GET /printer/printer/12
@@ -31,7 +31,7 @@ GET /printer/printer/12
 }
 ```
 
-修改打印店信息 PUT /printer/printer/:id
+* 修改打印店信息 PUT /printer/printer/:id
 ------------
 ```
 PUT /printer/printer/12

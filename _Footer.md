@@ -1,1 +1,1 @@
-[云印南天](http://www.yunyin.org)
+[云印南天官网](http://www.yunyin.org)|[云印南天微博](http://weibo.com/cloudPrint)|[云印南天微信](http://www.yunyin.org/assets/image/weixin_qrcode.png)|[许可协议](https://raw.githubusercontent.com/YunYinORG/YYF/master/LICENSE)

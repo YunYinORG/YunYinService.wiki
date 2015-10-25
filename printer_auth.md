@@ -1,4 +1,6 @@
-打印店断登陆接口
+Printer/auth
+-------------
+打印店登录认证接口 /pinter/auth/
 
 ##登录 POST /printer/auth/
 ```
@@ -23,5 +25,17 @@ POST /printer/auth/
     "name": "打印店名"
     }
   }
+}
+```
+
+## 注销 GET /printer/auth/logout
+```
+ GET /printer/auth/logout
+```
+响应
+```json
+{
+"status": 1,
+"info":"登录信息已注销！"
 }
 ```

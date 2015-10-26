@@ -2,7 +2,7 @@
 ==================
 打印店任务(订单)管理
 
-查询订单 GET /printer/status
+查询订单 GET /printer/task
 --------------- 
 ```
 GET /printer/task?page=1&status=1

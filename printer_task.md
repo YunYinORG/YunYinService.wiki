@@ -5,7 +5,7 @@
 查询订单 GET /printer/status
 --------------- 
 ```
-GET /printer/status?page=1&status=1
+GET /printer/task?page=1&status=1
 ```
 参数说明
 + `page`翻页默认为1[可缺省]

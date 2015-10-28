@@ -66,7 +66,26 @@ PUT /printer/task/123
 ```
 参数
 + `status`订单任务状态
-+ `payed` 支付状态(暂时忽略)
+响应
+```json
+{
+"status": 1,
+"info": "状态修改成功"
+}
+```
+
+* 确认支付 POST /printer/task/:id/pay
+------------------
+```
+POST /printer/task/123/pay
+```
+响应
+```json
+{
+"status": 1,
+"info": "已确认支付状态"
+}
+```
 
 获取原始文件 GET /task/:id/file
 -------------------

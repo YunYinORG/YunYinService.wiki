@@ -17,3 +17,6 @@
 * [密码password](printer_password)
 * [订单task](printer_task)
 * [用户user](printer_user)
+
+# 其他说明
+* [任务状态](other_status)

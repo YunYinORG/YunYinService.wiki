@@ -43,3 +43,23 @@ POST /card/
 "info":"认证失败"
 }
 ```
+
+
+获取信息 POST /card/phone
+--------
+需要包含用户token
+```
+POST /card/phone
+```
+参数说明
+* `apikey` 应用使用的APIkey 
+* `phone` 手机号
+
+返回数据
+成功操作
+```json
+{
+"status": 1,
+"info":"操作成功"
+}
+```

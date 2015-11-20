@@ -12,3 +12,7 @@ POST http://bbs.nankai.edu.cn/XXX
 * `apitoken`:应用授权token
 * `to`:接收者账号（学号）
 * `message`:消息内容
+返回响应(json编码)：
+```json
+{ status:"状态码1成功，0接收者账号不存在，-1账号验证错误，-2token无效，-3其他错误" }
+```

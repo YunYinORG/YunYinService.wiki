@@ -8,7 +8,7 @@
 POST /card/
 ```
 参数说明
-* `apikey` 应用使用的APIkey 
+* `key` 应用使用的APIkey 
 * `name`  用户姓名
 * `number` 学号
 * `school` 学校id(可选)
@@ -52,7 +52,7 @@ POST /card/
 POST /card/phone
 ```
 参数说明
-* `apikey` 应用使用的APIkey 
+* `key` 应用使用的APIkey 
 * `phone` 手机号
 
 返回数据

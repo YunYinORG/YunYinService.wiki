@@ -11,8 +11,11 @@ GET /user/
     "status": 1,
     "info": {
         "msg": "亲爱的同学,已经成功登录",
-        "name": "姓名",
-        "id": "5"
+        "user":{
+               "name":"姓名",
+                "id": "5",
+                "sch_id":"学校id"
+               }
     }
 }
 ```

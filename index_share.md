@@ -109,6 +109,6 @@ POST /share/123/print
 
 # TODO 尚未开放
 + POST /share/:id/up
-+ DElETE /share/:id/up
++ DELETE /share/:id/up
 + POST /share/:id/down
-+ DElETE /share/:id/down
++ DELETE /share/:id/down

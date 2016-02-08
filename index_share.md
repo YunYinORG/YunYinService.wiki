@@ -100,7 +100,7 @@ GET /share/search?page=1&key=关键字&tag=1
 打印
 ```
 POST /share/123/print
-{pri_id="打印店id",copies="份数",color="颜色",isdouble="双面",ppt="ppt类型",requrements="要求"}
+{pri_id="打印店id",copies="份数",color="颜色",isdouble="双面",ppt="ppt类型",requirements="要求"}
 ```
 
 参数：

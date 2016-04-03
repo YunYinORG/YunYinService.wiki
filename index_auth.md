@@ -1,6 +1,6 @@
-验证接口 之后会调整登陆策略
+验证接口 之后会调整登录策略
 
-## 登陆验证 POST /auth/
+## 登录验证 POST /auth/
 ```
 POST /auth/
 {number:'学号',password:'密码'}
@@ -30,7 +30,7 @@ POST /auth/
  }
 }
 ``` 
-登陆成功
+登录成功
 ```json
 {
 "status": 1,
